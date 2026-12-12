@@ -1,5 +1,4 @@
-<img src="https://tryhackme-badges.s3.amazonaws.com/freakfr0.png" alt="TryHackMe Badge" />
-
+<img src="https://cdn-images.tryhackme.com/public-profile/freakfr0/badge-dark-42db747b2485.png" alt="freakfr0's TryHackMe badge." width="400">
 <p align="left">
   <img align="left" height="260" src="https://lanyard.kyrie25.dev/api/989447136036941844?animatedDecoration=true&showDisplayName=true&forceGradient=false&hideDecoration=false&hideProfile=false&hideNameplate=false&hideTimestamp=false&bg=0&gradient=FFFFFF&waveSpotifyColor=FFFFFF&showBanner=animated&theme=light&clanbg=ADADAD&waveColor=FFFFFF)](https://discord.com/users/989447136036941844"/>
 </p>
